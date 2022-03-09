@@ -1,10 +1,5 @@
 This page exists to catalogue game bugs that are *not* emulation issues but actually occur on a real hardware.
 
-##### Table of Contents  
-[SNES / Super Famicom](#snes)
- 
-<a name="snes"/>
-
 ### SNES / Super Famicom
 
 | Game | Description | Source | 
