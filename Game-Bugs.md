@@ -102,9 +102,12 @@ This page exists to catalogue game bugs that are *not* emulation issues but actu
 |      Yuujin - Janjuu Gakuen 2 (J)      |      Sometimes the Characters will disappear or flash heavily, happens on hardware in the same places.      |      ZSNES forum      |
 |      Zombies Ate My Neighbors (USA)      |      Line error on titlescreen, when the title is waving, 1 line wraps around to the other side of the screen      |      ZSNES forum      |
 
-### _**Sources:**_
+### Sources
 **Github (old bsnes github site):** https://archive.is/jd5qL
+
 **ZSNES forum (bsnes_thread.zip)**: https://gitlab.com/higan/bsnes-history-kit/-/tree/master/sources/tukuyomi/misc
+
 **Blargg's site**: https://www.slack.net/~ant/info/buggy-music.html
+
 More infos about Blargg's issues: 
 >Listed are music tracks that have been tested on hardware and verified to sound wrong or odd, either due to a bad rip or because they just sound that way. Refer to this if you're developing an emulator and find a music track that sounds wrong, before you look for a problem in your emulator. SPC tracks have been verified by loading them into the SPC-700 unit on a SNES using a custom development cartridge.
