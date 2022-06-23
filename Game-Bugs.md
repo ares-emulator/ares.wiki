@@ -116,4 +116,4 @@ More infos about Blargg's issues:
 
 | Game | Description | Source | 
 |     :---     |     :---     |     :---      |  
-|      Logic Pro Adventure      |      Entire sprite goes missing during idle animation except for arm.      |      https://user-images.githubusercontent.com/50224630/175405516-115afa78-4699-4962-900d-02bb5e5d5d21.mp4      |
+|      Logic Pro Adventure      |      Entire sprite goes missing during idle animation except for arm.      |      https://imgur.com/ROwDZX0      |
