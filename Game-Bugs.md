@@ -111,3 +111,9 @@ This page exists to catalogue game bugs that are *not* emulation issues but actu
 
 More infos about Blargg's issues: 
 >Listed are music tracks that have been tested on hardware and verified to sound wrong or odd, either due to a bad rip or because they just sound that way. Refer to this if you're developing an emulator and find a music track that sounds wrong, before you look for a problem in your emulator. SPC tracks have been verified by loading them into the SPC-700 unit on a SNES using a custom development cartridge.
+
+### PS1 / Sony Playstation
+
+| Game | Description | Source | 
+|     :---     |     :---     |     :---      |  
+|      Logic Pro Adventure      |      Entire sprite goes missing during idle animation except for arm.      |      https://user-images.githubusercontent.com/50224630/175405516-115afa78-4699-4962-900d-02bb5e5d5d21.mp4      |
