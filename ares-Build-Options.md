@@ -58,7 +58,7 @@ These options generally control compile optimizations and options that affect co
 ## Linux-specific Packaging Options
 
 #### `CMAKE_INSTALL_PREFIX`
-Default: None (uses `rundir` in the build directory when unset).
+Default: None (uses system defaults as defined by `GNUInstallDirs` when unset).
 
 <!-- todo: this actually uses ARES_PREFIX at the moment, remove this when it's fixed -->
 
