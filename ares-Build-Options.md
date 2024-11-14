@@ -50,6 +50,7 @@ These options generally control compile optimizations and options that affect co
 | ENABLE_CCACHE | Sets whether to use Ccache to speed up compilation. Disabling Ccache is recommended if you are experimenting with compilation options or working on the build system. | `ON` | All |
 | CHECK_IPO | Controls whether CMake's interprocedural optimization (LTO) is enabled. | `ON` | All |
 | ARES_PRECOMPILE_HEADERS | Controls whether to precompile headers to reduce compile times. Turn off if you encounter compile issues. | `ON` | All |
+<!-- todo: link these next two options to the macOS build page codesigning section that describes what they mean -->
 | ARES_CODESIGN_TEAM | Apple Development Team ID for producing signed builds on macOS | None | macOS |
 | ARES_CODESIGN_IDENTITY | Apple Development identity string for producing signed builds on macOS | None | macOS |
 | ENABLE_COMPILER_TRACE | Enable clang compiler traces for debugging compiler performance | None | All |
@@ -60,6 +61,8 @@ These options generally control compile optimizations and options that affect co
 
 #### `CMAKE_INSTALL_PREFIX`
 Default: None (uses `rundir` in the build directory when unset).
+
+<!-- todo: this actually uses ARES_PREFIX at the moment, remove this when it's fixed -->
 
 Specify a prefix where you intend to install librashader.
 
