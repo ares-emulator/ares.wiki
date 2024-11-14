@@ -1,5 +1,3 @@
-# ares Build Options
-
 When generating/configuring ares on any platform, a number of configuration options are available. 
 
 * [Primary Configuration](#primary-configuration-options) - General ares configuration
