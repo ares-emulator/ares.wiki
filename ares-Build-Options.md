@@ -108,3 +108,4 @@ These options control whether ares will search for and attempt to build with the
 | CMAKE_C_COMPILER | Specify a non-default C compiler for the build. Works with Ccache. | Default | All |
 | CMAKE_CXX_COMPILER | Specify a non-default C++ compiler for the build. Works with Ccache. | Default | All |
 | CMAKE_PREFIX_PATH | Specify directories in which to search for dependencies in addition to the defaults. | Default | All |
+| CMAKE_INSTALL_PREFIX | Specify a prefix in which to install ares after building. On macOS and Windows, this is essentially just a file-copy operation. On Linux, however, it has [particular significance](#cmake_install_prefix). | Default | All |
