@@ -47,7 +47,7 @@ These options generally control compile optimizations and options that affect co
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
 | ARES_BUILD_LOCAL | Controls the `-march=native` option for producing more optimized code for the target machine. Also controls certain entitlements and runtime options on macOS that interfere with debugging but are required for notarization and distribution. | `ON` | All |
-| ENABLE_CCACHE | Sets whether to use Ccache to speed up compilation. Disabling Ccache is recommended if you are experimenting with compilation options or working on the build system. | `OFF` | All |
+| ENABLE_CCACHE | Sets whether to use Ccache to speed up compilation. Disabling Ccache is recommended if you are experimenting with compilation options or working on the build system. | `ON` | All |
 | CHECK_IPO | Controls whether CMake's interprocedural optimization (LTO) is enabled. | `ON` | All |
 | ARES_PRECOMPILE_HEADERS | Controls whether to precompile headers to reduce compile times. Turn off if you encounter compile issues. | `ON` | All |
 | ARES_CODESIGN_TEAM | Apple Development Team ID for producing signed builds on macOS | None | macOS |
