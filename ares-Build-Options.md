@@ -6,11 +6,11 @@ When generating/configuring ares on any platform, a number of configuration opti
 * [Compilation](#compilation-options) - Options that control build optimizations and compiler configuration
 * [Linux-specific Packaging](#linux-specific-packaging-options) - Options specific Linux build configurations
 * [Miscellaneous](#miscellaneous-options) - Debugging, experimental features, advanced options
-* [Useful CMake Default](#other-useful-cmake-options) - Other non-ares-specific CMake variables that may be useful
+* [Useful CMake Options](#other-useful-cmake-options) - Other non-ares-specific CMake variables that may be useful
 
 ## Primary Configuration Options
 
-### `ARES_CORES`
+#### `ARES_CORES`
 Default: `"a26;fc;sfc;sg;ms;md;ps1;pce;ng;msx;cv;myvision;gb;gba;ws;ngp;spec;n64"`
 
 By default, ares configures with all emulator cores. To specify that only a subset of cores should be built, use the `-DARES_CORES` option. For example:
@@ -20,7 +20,7 @@ cmake .. -G Ninja -DARES_CORES="a26;n64;sg;myvision"
 
 ---
 
-### `CMAKE_BUILD_TYPE`
+#### `CMAKE_BUILD_TYPE`
 Default: `RelWithDebInfo`
 
 Multi-configuration generators (Xcode, Visual Studio, Ninja Multi-Config) will automatically configure with all build configurations available. Single-configuration generators will configure by default using the `RelWithDebInfo` configuration. To specify another configuration, use `-DCMAKE_BUILD_TYPE`:
@@ -33,7 +33,7 @@ Supported build types are `<Debug|Release|RelWithDebInfo|MinSizeRel>`.
 
 ---
 
-### `ARES_ENABLE_LIBRASHADER`
+#### `ARES_ENABLE_LIBRASHADER`
 Default: `ON`
 
 This flag may be disabled if you wish to compile without librashader and slang-shaders, producing a slimmer build. Note that the librashader header is still required to build without librashader; however, this header is bundled as a dependency on all platforms and it should not be necessary to install any dependency to build without librashader.
@@ -58,7 +58,7 @@ These options generally control compile optimizations and options that affect co
 
 ## Linux-specific Packaging Options
 
-### `CMAKE_INSTALL_PREFIX`
+#### `CMAKE_INSTALL_PREFIX`
 Default: None (uses `rundir` in the build directory when unset).
 
 Specify a prefix where you intend to install librashader.
@@ -68,7 +68,7 @@ Specify a prefix where you intend to install librashader.
 
 ---
 
-### `ARES_BUNDLE_SHADERS`
+#### `ARES_BUNDLE_SHADERS`
 Default: `ON`
 
 Set to `OFF` to not `install` libretro shaders with ares in the ares data directory. Intended for use with package manager installs of libretro's slang-shaders.
