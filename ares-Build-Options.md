@@ -57,16 +57,6 @@ These options generally control compile optimizations and options that affect co
 
 ## Linux-specific Packaging Options
 
-#### `CMAKE_INSTALL_PREFIX`
-Default: None (uses system defaults as defined by `GNUInstallDirs` when unset).
-
-<!-- todo: this actually uses ARES_PREFIX at the moment, remove this when it's fixed -->
-
-Specify a prefix where you intend to install librashader.
-
-> [!IMPORTANT]
-> If you wish to specify this option, it **must** be specified when you configure/generate the build system. This is because `nall` uses this value when searching for data in the `prefixSharedData` folder. Invoking `cmake --install . --prefix` with a different prefix than you configured with is a fatal error.
-
 ---
 
 #### `ARES_BUNDLE_SHADERS`
@@ -108,4 +98,4 @@ These options control whether ares will search for and attempt to build with the
 | CMAKE_C_COMPILER | Specify a non-default C compiler for the build. Works with Ccache. | Default | All |
 | CMAKE_CXX_COMPILER | Specify a non-default C++ compiler for the build. Works with Ccache. | Default | All |
 | CMAKE_PREFIX_PATH | Specify directories in which to search for dependencies in addition to the defaults. | Default | All |
-| CMAKE_INSTALL_PREFIX | Specify a prefix in which to install ares after building. On macOS and Windows, this is essentially just a file-copy operation. On Linux, however, it has [particular significance](#cmake_install_prefix). | Default | All |
+| CMAKE_INSTALL_PREFIX | Specify a prefix in which to install ares after building. On macOS and Windows, this is essentially just a file-copy operation. | Default | All |
