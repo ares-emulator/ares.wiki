@@ -59,4 +59,4 @@ After configuration, build ares:
 ```
 cmake --build . --config RelWithDebInfo
 ```
-For further configuration options, see the [Build Options] page.
+For further configuration options, see the [Build Options](../ares-Build-Options) page.
