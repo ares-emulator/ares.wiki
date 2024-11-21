@@ -30,4 +30,4 @@ After configuration, build ares:
 ```
 make desktop-ui -j8
 ```
-For further configuration options, see the [Build Options] page.
+For further configuration options, see the [Build Options](../ares-Build-Options) page.
