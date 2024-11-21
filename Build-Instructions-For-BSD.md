@@ -52,4 +52,4 @@ After building, products can be found in the `rundir` folder. ares can be run fr
 cmake --install . --prefix <your install prefix>
 ```
 
-For further configuration options, see the [Build Options] page.
+For further configuration options, see the [Build Options](../ares-Build-Options) page.
