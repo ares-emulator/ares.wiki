@@ -81,7 +81,7 @@ These options control whether ares will search for and attempt to build with the
 | ARES_ENABLE_UDEV | Enables the udev input driver | `ON` | Linux |
 | ARES_ENABLE_UHID | Enables the uhid input driver | `ON` | Linux |
 
-## Miscellaneous
+## Miscellaneous Options
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
 | CCACHE_PROGRAM | Point CMake toward a specific Ccache installation location | `ON` | All |
@@ -91,6 +91,7 @@ These options control whether ares will search for and attempt to build with the
 | WITH_SYSTEM_ZLIB | Try to use a system-installed zlib when compiling libchdr  | `OFF` | All |
 | USE_QT5 | Try to build with QT5 on Linux instead of GTK3 | `OFF` | Linux |
 | ARES_VERSION_OVERRIDE | Define a custom ares version when building. | Default | All |
+| ARES_PROFILE_ACCURACY | Mostly unused in modern versions of ares; acts as a compile-time switch to prefer accuracy over performance in certain areas in some emulator cores. | `OFF` | ALL |
 
 ## Other Useful CMake Options
 | Variable  | Description | Default | OS  |
@@ -98,4 +99,4 @@ These options control whether ares will search for and attempt to build with the
 | CMAKE_C_COMPILER | Specify a non-default C compiler for the build. Works with Ccache. | Default | All |
 | CMAKE_CXX_COMPILER | Specify a non-default C++ compiler for the build. Works with Ccache. | Default | All |
 | CMAKE_PREFIX_PATH | Specify directories in which to search for dependencies in addition to the defaults. | Default | All |
-| CMAKE_INSTALL_PREFIX | Specify a prefix in which to install ares after building. On macOS and Windows, this is essentially just a file-copy operation. | Default | All |
+| CMAKE_INSTALL_PREFIX | Specify a prefix in which to install ares after building. | Default | All |
