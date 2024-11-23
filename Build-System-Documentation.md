@@ -1,6 +1,6 @@
 This document provides an overview of the general design and structure behind ares's CMake build system generator.
 
-At a high level, all CMake code directly related to internal build system considerations (compiler/architecture configuration, project generation, dependency management, code signing, app bundling and installation) lives in this `cmake` folder. The tree of files that manage this functionality all branch off of `common/bootstrap.cmake` into various OS-specific and common files.
+At a high level, all CMake code directly related to internal build system considerations (compiler/architecture configuration, project generation, dependency management, code signing, app bundling and installation) lives in the top-level `cmake` folder. The tree of files that manage this functionality all branch off of `common/bootstrap.cmake` into various OS-specific and common files.
 
 CMake code related to the actual generation and building of specific ares components lives in the CMakeLists.txt for each target, as well as auxiliary and OS-specific files for those targets where necessary.
 
@@ -45,15 +45,15 @@ The only way to handle these problems effectively and correctly (considering all
 
 ares needs to assemble a complete tree of dependencies ad-hoc as part of the configuration process. It does this by checking the linked libraries and interface linked libraries of each target recursively and building a set. Because we can link libraries using CMake [generator expressions], the potential complexity of deriving a CMake target from a link expression can be very high. As such, some restrained usage of the `target_link_libraries` command is required. For targets that require special consideration by the dependency resolver (generally, this is any library bundled with ares), the following link expressions are supported:
 
-[$<LINK_LIBRARY:<link-type>,<target>]
+[$<LINK_LIBRARY:\<link-type>,\<target>>](https://cmake.org/cmake/help/latest/manual/cmake-generator-expressions.7.html#genex:LINK_LIBRARY)
 
 This generator expression specifies a link method; it is used to link to system-level Framework targets on macOS, as well as weakly linking library targets on macOS.
 
-[$<$<BOOL:<bool>>:<target>]
+[$<$<BOOL:\<bool>>:\<target>>](https://cmake.org/cmake/help/latest/manual/cmake-generator-expressions.7.html#genex:IF)
 
 The standard boolean generator expression; commonly used to link a target conditionally if the package for it has been located successfully.
 
-[$<PLATFORM_ID:<platform>>:<target>] or [$<NOT:$<PLATFORM_ID:<platform>>:<target>>]
+[$<PLATFORM_ID:\<platform>>:\<target>](https://cmake.org/cmake/help/latest/manual/cmake-generator-expressions.7.html#genex:PLATFORM_ID) or [$<NOT:$<PLATFORM_ID:\<platform>>:\<target>>](https://cmake.org/cmake/help/latest/manual/cmake-generator-expressions.7.html#genex:PLATFORM_ID)
 
 Generator expression used to link a library conditionally depending on target platform.
 
