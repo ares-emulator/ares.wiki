@@ -7,7 +7,7 @@ To make it easier to get started with ares development, ares's build system will
 
 Precompiling these dependencies is done for a few reasons. Primarily, it is for the convenience of getting started with a fresh ares development environment; it is somewhat cumbersome to require an entire Rust toolchain on all platforms and the extensive set of SPIR-V dependencies on macOS when nothing in ares itself uses them directly.
 
-In order to exercise control over these prebuilt dependencies, and offer some degree of attestation for their builds, we use a dedicated repository [ares-deps] to build them. This is a small collection of shell scripts that configures, optionally patches, builds, and packages our dependency libraries for all applicable platforms and architectures.
+In order to exercise control over these prebuilt dependencies, and offer some degree of attestation for their builds, we use a dedicated repository [ares-deps](https://github.com/ares-emulator/ares-deps) to build them. This is a small collection of shell scripts that configures, optionally patches, builds, and packages our dependency libraries for all applicable platforms and architectures.
 
 After building, the dependencies are hashed and uploaded. When the primary ares repository pulls them in, we use the checksums to verify their integrity.
 
