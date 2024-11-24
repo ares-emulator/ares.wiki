@@ -2,7 +2,7 @@
 > This page applies to the [in-development new build system](https://github.com/ares-emulator/ares/pull/1686/). For current build instructions, see [here](https://github.com/ares-emulator/ares/blob/master/README.md).
 
 ## Table of Contents
-* [Debian-based (Ubuntu, etc)](#Debian-based)
+* [Debian-based (Ubuntu, etc)](#debian-based-build-instructions)
 * [Red Hat / Fedora](#Red Hat-based)
 * Others(#Other)
 
