@@ -14,6 +14,6 @@ For general CMake build system documentation, see [Build System Documentation](B
 
 For a complete list of ares build options, see the [build options page](ares-Build-Options).
 
-For an overview of the role of the dedicated ares-deps repository, see [ares-deps](ares-deps).
+For an overview of the role of the dedicated ares-deps repository, see [ares-deps](ares%E2%80%90deps).
 
 For legacy build instructions, see [Legacy Build Instructions](Legacy-Build-Instructions).
