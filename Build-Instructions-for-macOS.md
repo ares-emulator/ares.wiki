@@ -16,13 +16,15 @@ First, clone the ares repository:
 git clone https://github.com/ares-emulator/ares
 cd ares
 ```
+### Xcode builds
+
 The recommended build process involves setting up an Xcode project, which may be done by using the `macos` CMake preset:
 ```
 cmake --preset macos
 ```
 This generates an Xcode project in the `build_macos` folder capable of building all `ares` targets including subprojects.
 
-To build ares from this project, select the `desktop-ui` target and build.
+To build ares from this project, select the `desktop-ui` target in the target dropdown and hit the build button.
 
 By default, a single-architecture project with the host architecture is generated. To build universal binaries or cross-compile, the `-DCMAKE_OSX_ARCHITECTURES="x86_64;arm64"` option can be specified in addition to the preset.
 
