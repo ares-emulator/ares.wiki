@@ -82,7 +82,77 @@ cmake --install . --prefix </your/chosen/prefix>
 
 # Red-Hat based (Fedora, etc.)
 
-TODO
+#### 1. Install dependencies
+
+* In a terminal window, install ares dependencies using `dnf`:
+
+    Build system dependencies:
+
+    ```
+    sudo dnf install cmake ninja-build pkg-config curl ccache git
+    ```
+
+    Compiling with clang is optional, but generally recommended:
+    ```
+    sudo dnf install clang
+    ```
+
+    Next, install required ares dependencies:
+
+    ```
+    sudo dnf install \
+        gtk3-devel \
+        libx11-devel \
+        libXrandr-devel \
+        mesa-libGL-devel \
+    ```
+    
+    Lastly, install optional dependencies (at least one audio driver is recommended):
+    ```
+    sudo dnf install \
+        openal-soft-devel \
+        alsa-lib-devel \
+        sdl2-devel \
+        pulseaudio-libs-devel
+    ```
+    Installing [librashader (via Open Build Service)](https://software.opensuse.org//download.html?project=home%3Achyyran%3Alibrashader&package=librashader) is also recommended but not required.
+
+#### 2. Get the source code
+
+1. In a terminal window, navigate to a directory where you would like to build ares.
+2. Clone the ares repository and change into its directory:
+
+```
+git clone https://github.com/ares-emulator/ares
+cd ares
+```
+
+#### 3. Build ares
+
+First, generate a build environment:
+
+```
+mkdir build && cd build
+cmake .. -G Ninja
+```
+During the above generation step, you can optionally configure ares in a number of ways. See the [Build Options](ares-Build-Options) page for a full list of configuration options.
+
+Next, build the project:
+
+```
+cmake --build .
+```
+
+With ares built, you may run it from the staging directory:
+
+```
+./rundir/bin/ares
+```
+If you want to install ares to another location, you may also optionally do so with CMake:
+
+```
+cmake --install . --prefix </your/chosen/prefix>
+```
 
 
 # Other
