@@ -29,7 +29,7 @@
     sudo apt install \
         libgtk-3-dev \
         libcanberra-gtk-module \
-        libgl1-mesa-dev
+        libgl-dev
     ```
     
     Lastly, install optional dependencies (at least one audio driver is recommended):
