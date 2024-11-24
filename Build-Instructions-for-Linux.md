@@ -11,19 +11,19 @@
 #### 1. Install dependencies
 
 * In a terminal window, install ares dependencies using `apt`:
-    * Build system dependencies:
+
+    First, install build system dependencies:
 
     ```
-    sudo apt install \
-        build-essential \
-        cmake \
-        ninja-build \
-        pkg-config \
-        curl \
-        ccache \
-        git
+    sudo apt install build-essential cmake ninja-build pkg-config curl ccache git
     ```
-    * Required ares dependencies:
+
+    Compiling with clang is optional, but generally recommended:
+    ```
+    sudo apt install clang
+    ```
+
+    Next, install required ares dependencies:
 
     ```
     sudo apt install \
@@ -31,7 +31,8 @@
         libcanberra-gtk-module \
         libgl1-mesa-dev
     ```
-    * Optional but recommended ares dependencies:
+    
+    Lastly, install optional dependencies (at least one audio driver is recommended):
     ```
     sudo apt install \
         libasound2-dev \
@@ -40,7 +41,7 @@
         libsdl2-dev \
         libpulse-dev
     ```
-    [librashader (via Open Build Service)](https://software.opensuse.org//download.html?project=home%3Achyyran%3Alibrashader&package=librashader)
+    Installing [librashader (via Open Build Service)](https://software.opensuse.org//download.html?project=home%3Achyyran%3Alibrashader&package=librashader) is also recommended but not required.
 
 #### 2. Get the source code
 
