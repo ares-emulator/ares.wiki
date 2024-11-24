@@ -1,6 +1,8 @@
 # [Home](Home)
 
-# Build Instructions
+# [Install Instructions](Install-Instructions)
+
+# [Build Instructions](Build-Instructions]
 
 * [Windows](Build-Instructions-For-Windows)
 * [macOS](Build-Instructions-For-macOS)
