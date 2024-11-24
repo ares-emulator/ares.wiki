@@ -3,7 +3,7 @@
 
 ## Table of Contents
 * [Debian-based (Ubuntu, etc)](#debian-based-build-instructions)
-* [Red Hat / Fedora](#Red Hat-based)
+* [Red Hat-based (Fedora, etc)](#red-hat-based-fedora-etc)
 * Others(#Other)
 
 # Debian-based Build Instructions
