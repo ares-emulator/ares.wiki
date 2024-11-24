@@ -1,6 +1,86 @@
 > [!NOTE]
 > This page applies to the [in-development new build system](https://github.com/ares-emulator/ares/pull/1686/). For current build instructions, see [here](https://github.com/ares-emulator/ares/blob/master/README.md).
 
+## Table of Contents
+* [Debian-based (Ubuntu, etc)](#Debian-based)
+* [Red Hat / Fedora](#Red Hat-based)
+* Others(#Other)
+
+# Debian-based Build Instructions
+
+#### 1. Install dependencies
+
+* In a terminal window, install ares dependencies using `apt`:
+    * Build system dependencies:
+
+    ```
+    sudo apt install \
+        build-essential \
+        cmake \
+        ninja-build \
+        pkg-config \
+        curl \
+        ccache \
+        git
+    ```
+    * Required ares dependencies:
+
+    ```
+    sudo apt install \
+        libgtk-3-dev \
+        libcanberra-gtk-module \
+        libgl1-mesa-dev
+    ```
+    * Optional but recommended ares dependencies:
+    ```
+    sudo apt install \
+        libasound2-dev \
+        libao-dev \
+        libopenal-dev \
+        libsdl2-dev \
+        libpulse-dev
+    ```
+    [librashader (via Open Build Service)](https://software.opensuse.org//download.html?project=home%3Achyyran%3Alibrashader&package=librashader)
+
+#### 2. Get the source code
+
+1. In a terminal window, navigate to a directory where you would like to build ares.
+2. Clone the ares repository and change into its directory: `git clone https://github.com/ares-emulator/ares && cd ares`
+
+#### 3. Build ares
+
+First, generate a build environment:
+
+```
+mkdir build && cd build
+cmake .. -G Ninja
+```
+During the above generation step, you can optionally configure ares in a number of ways. See the [Build Options](Build-Options) page for a full list of configuration options.
+
+Next, build the project:
+
+```
+cmake --build .
+```
+
+With ares built, you may run it from the staging directory:
+
+```
+./rundir/bin/ares
+```
+If you want to install ares to another location, you may also optionally do so with CMake:
+
+```
+cmake --install . --prefix </your/chosen/prefix>
+```
+
+# Red-Hat based (Fedora, etc.)
+
+TODO
+
+
+# Other
+
 ### Prerequisites
 
 * Git
