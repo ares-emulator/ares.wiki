@@ -46,7 +46,12 @@
 #### 2. Get the source code
 
 1. In a terminal window, navigate to a directory where you would like to build ares.
-2. Clone the ares repository and change into its directory: ```git clone https://github.com/ares-emulator/ares && cd ares```
+2. Clone the ares repository and change into its directory:
+
+```
+git clone https://github.com/ares-emulator/ares
+cd ares
+```
 
 #### 3. Build ares
 
