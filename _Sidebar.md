@@ -1,8 +1,12 @@
 # [Home](Home)
 
 # [Install Instructions](Install-Instructions)
+* [Windows](Install-Instructions#Windows)
+* [macOS](Install-Instructions#macOS)
+* [Linux](Install-Instructions#Linux)
+* [BSD](Install-Instructions#FreeBSD)
 
-# [Build Instructions](Build-Instructions]
+# [Build Instructions](Build-Instructions)
 
 * [Windows](Build-Instructions-For-Windows)
 * [macOS](Build-Instructions-For-macOS)
