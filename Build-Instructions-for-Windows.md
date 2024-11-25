@@ -3,6 +3,10 @@
 
 ares on Windows can be built either via the default Windows shell, or within an MSYS2/MinGW environment.
 
+## Table of Contents
+* [Windows Command Prompt](#windows-command-prompt-msvcclang-cl)
+* [MSYS2/MinGW](#msys2mingw)
+
 ## Windows Command Prompt (MSVC/Clang-CL)
 
 ### Prerequisites
@@ -11,8 +15,7 @@ ares on Windows can be built either via the default Windows shell, or within an 
 * CMake 3.28 or higher
 * Git for Windows
 * Visual Studio 17 2022
-
-Ensure that the "Desktop Development with C++" package is included in your Visual Studio 2022 installation. Building ares with clang also requires that the "C++ Clang tools for Windows" package is installed.
+    * Ensure that the "Desktop Development with C++" package is included in your Visual Studio 2022 installation. Building ares with clang also requires that the "C++ Clang tools for Windows" package is installed.
 
 ### Configuration
 
@@ -33,30 +36,92 @@ cmake --preset windows-msvc
 ```
 Visual Studio presets will generate single-architecture configuration with the host architecture will be created; if you would like to compile for a specific architecture, you may specify `-A x64` or `-A arm64` as appropriate. Multi-architecture configuration is not supported. 32-bit `x86` builds are not currently supported (*note 10/14: WIP, may work, just untested*).
 
+If you wish to build ares from the command line rather than within Visual Studio, you may do so:
+```
+cd <build_msvc|build_vsclang>
+cmake --build .
+```
+
 ## MSYS2/MinGW
 
 Under MSYS2/MinGW, the same Visual Studio CMake presets above are also supported. Under MSYS2/MinGW, we may also however build with GNU Clang or GCC.
 
-### Prerequisites
+### 1. Install dependencies
 
-* MSYS2
-* An appropriate MSYS2 [environment](https://www.msys2.org/docs/environments/), such as CLANG64
-* A suitable MinGW toolchain, for example [mingw-w64-llvm](https://packages.msys2.org/base/mingw-w64-llvm) 
-* Git (`pacman -S git`)
-* CMake 3.28 or higher (`pacman -S cmake`)
+* First, install [MSYS2](https://www.msys2.org). Click below for the directions for your CPU architecture.
+
+<details>
+  <summary>x64</summary>
+
+* After installing MSYS2, launch the `clang64` environment from the root `msys2` folder in your `C:/` drive.
+
+    Next, install clang:
+    ```
+    pacman -S mingw-w64-clang-x86_64-clang
+    ```
+    Now, install required dependencies:
+
+    ```
+    pacman -S git cmake curl
+    ```
+
+    To build ares, Ninja is the recommended build tool:
+
+    ```
+    pacman -S ninja
+    ```
+
+    If you prefer to use MinGW Makefiles, run `pacman -S make` instead.
+
+</details>
+
+<details>
+  <summary>ARM64</summary>
+
+* After installing MSYS2, launch the `clangarm64` environment from the root `msys2` folder in your C:/ drive.
+
+    Next, install clang:
+    ```
+    pacman -S mingw-w64-clang-aarch64-clang
+    ```
+    Now, install required dependencies:
+
+    ```
+    pacman -S git mingw-w64-clang-aarch64-cmake curl
+    ```
+
+    To build ares, Ninja is the recommended build tool:
+
+    ```
+    pacman -S mingw-w64-clang-aarch64-ninja 
+    ```
+
+    If you prefer to use MinGW Makefiles, run `pacman -S make` instead.
+</details>
+
+### 2. Get the source code
 
 First, clone the ares repository:
 ```
 git clone https://github.com/ares-emulator/ares
 cd ares
 ```
+
+### 3. Build ares
+
 Then, invoke CMake as normal with your chosen generator, e.g Ninja:
 ```
 mkdir build && cd build
-cmake .. -G "Ninja Multi-Config"
-```
-After configuration, build ares:
-```
-cmake --build . --config RelWithDebInfo
+cmake .. -G Ninja -DCMAKE_BUILD_TYPE=RelWithDebInfo
 ```
 For further configuration options, see the [Build Options](ares-Build-Options) page.
+
+After configuration, build ares:
+```
+cmake --build .
+```
+
+After building ares, the artifacts will be located in the `build/desktop-ui/rundir` folder. ares.exe may be run from here, or the rundir may be relocated wherever you wish to install. You may optionally run CMake install to install ares:
+
+```
+cmake --install . --prefix </your/install/location>
