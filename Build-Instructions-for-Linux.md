@@ -209,3 +209,35 @@ cmake --install . --prefix <your install prefix>
 ```
 
 For further configuration options, see the [Build Options](ares-Build-Options) page.
+
+# Staging Directory Structure
+
+The build staging directory uses a standard prefix structure described below. Since ares does not ship any libraries, ares can be run freely from this staging directory, and the rundir can also be relocated. It is still, however, recommended to use CMake's `--install` command to install ares in a particular location. Installs and staging follow CMake `GNUInstallDirs` conventions for directory naming.
+
+```
+rundir
+  ├─ bin
+  │   ├─ ares
+  │   └─ sourcery
+  └─ share
+      ├─ ares
+      │   ├─ Database
+      │   │     ├─ Arcade.bml
+      │   │     ├─ BS Memory.bml
+      │   │     ├─ Famicom.bml
+      │   │     ├─ MSX.bml
+      │   │     ├─ MSX2.bml
+      │   │     ├─ Neo Geo.bml
+      │   │     ├─ Sufami Turbo.bml
+      │   │     ├─ Super Famicom Boards.bml
+      │   │     └─ Super Famicom.bml
+      │   └─ Shaders
+      │         └─ <contents of slang-shaders>
+      ├─ applications
+      │       └─ ares.desktop
+      └─ icons
+           └─ hicolor
+                 └─ 256x256
+                       └─ apps
+                            └─ ares.png
+```
