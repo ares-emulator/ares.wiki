@@ -57,7 +57,7 @@ Under MSYS2/MinGW, the same Visual Studio CMake presets above are also supported
 
     Next, install clang:
     ```
-    pacman -S mingw-w64-clang-x86_64-clang
+    pacman -S mingw-w64-clang-x86_64-toolchain
     ```
     Now, install required dependencies:
 
@@ -82,7 +82,7 @@ Under MSYS2/MinGW, the same Visual Studio CMake presets above are also supported
 
     Next, install clang:
     ```
-    pacman -S mingw-w64-clang-aarch64-clang
+    pacman -S mingw-w64-clang-aarch64-toolchain
     ```
     Now, install required dependencies:
 
