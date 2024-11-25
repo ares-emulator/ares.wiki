@@ -4,7 +4,8 @@
 ## Table of Contents
 * [Debian-based (Ubuntu, etc)](#debian-based-build-instructions)
 * [Red Hat-based (Fedora, etc)](#red-hat-based-fedora-etc)
-* Others(#Other)
+* [Others](#other)
+* [Staging Directory Structure](#staging-directory-structure)
 
 # Debian-based Build Instructions
 
