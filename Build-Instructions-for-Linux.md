@@ -2,26 +2,27 @@
 > This page applies to the [in-development new build system](https://github.com/ares-emulator/ares/pull/1686/). For current build instructions, see [here](https://github.com/ares-emulator/ares/blob/master/README.md).
 
 ## Table of Contents
-* [Debian-based (Ubuntu, etc)](#debian-based-build-instructions)
-* [Red Hat-based (Fedora, etc)](#red-hat-based-fedora-etc)
-* [Others](#other)
+* [Installing Dependencies](#1-install-dependencies)
+* [Cloning ares](#2-get-the-source-code)
+* [Building ares](#3-build-ares)
 * [Staging Directory Structure](#staging-directory-structure)
 
-# Debian-based Build Instructions
+## 1. Install dependencies
 
-#### 1. Install dependencies
+<details>
+  <summary>Debian-based (Ubuntu, etc.)</summary>
 
 * In a terminal window, install ares dependencies using `apt`:
 
     First, install build system dependencies:
 
     ```
-    sudo apt install build-essential cmake ninja-build pkg-config curl ccache git
+    sudo apt install build-essential cmake pkg-config curl ccache git
     ```
 
-    Compiling with clang is optional, but generally recommended:
+    Compiling with clang, Ninja and Ccache is optional, but generally recommended:
     ```
-    sudo apt install clang
+    sudo apt install clang ninja-build ccache
     ```
 
     Next, install required ares dependencies:
@@ -44,58 +45,22 @@
     ```
     Installing [librashader (via Open Build Service)](https://software.opensuse.org//download.html?project=home%3Achyyran%3Alibrashader&package=librashader) is also recommended but not required.
 
-#### 2. Get the source code
+</details>
 
-1. In a terminal window, navigate to a directory where you would like to build ares.
-2. Clone the ares repository and change into its directory:
-
-```
-git clone https://github.com/ares-emulator/ares
-cd ares
-```
-
-#### 3. Build ares
-
-First, generate a build environment:
-
-```
-mkdir build && cd build
-cmake .. -G Ninja
-```
-During the above generation step, you can optionally configure ares in a number of ways. See the [Build Options](ares-Build-Options) page for a full list of configuration options. If you wish to compile with clang in particular, pass `-DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++` at the generation step.
-
-Next, build the project:
-
-```
-cmake --build .
-```
-
-With ares built, you may run it from the staging directory:
-
-```
-./rundir/bin/ares
-```
-If you want to install ares to another location, you may also optionally do so with CMake:
-
-```
-cmake --install . --prefix </your/chosen/prefix>
-```
-
-# Red-Hat based (Fedora, etc.)
-
-#### 1. Install dependencies
+<details>
+  <summary>Red Hat-based (Fedora, etc.)</summary>
 
 * In a terminal window, install ares dependencies using `dnf`:
 
     Build system dependencies:
 
     ```
-    sudo dnf install cmake ninja-build pkg-config curl ccache git
+    sudo dnf install cmake pkg-config curl git
     ```
 
-    Compiling with clang is optional, but generally recommended:
+    Compiling with clang, Ninja, and Ccache is not required, but generally recommended:
     ```
-    sudo dnf install clang
+    sudo dnf install clang ninja-build ccache
     ```
 
     Next, install required ares dependencies:
@@ -118,7 +83,46 @@ cmake --install . --prefix </your/chosen/prefix>
     ```
     Installing [librashader (via Open Build Service)](https://software.opensuse.org//download.html?project=home%3Achyyran%3Alibrashader&package=librashader) is also recommended but not required.
 
-#### 2. Get the source code
+</details>
+
+<details>
+  <summary>Other distributions</summary>
+
+* Building ares on other Linux distributions should not present a high degree of difficulty. The primary requirement is that OpenGL and one of ares's audio drivers is supported on the system. Here we present general package requirements
+
+    ### Prerequisites
+
+    * Git
+    * CMake 3.28 or higher
+    * Clang or GCC
+    * pkg-config
+
+    Optional but recommended build tools include:
+
+    * Ninja
+    * Ccache
+
+    ares requires development versions of the following packages in order to build:
+
+    * X11
+    * libGL
+    * GTK3
+
+    Recommended development packages include:
+
+    * [librashader](https://software.opensuse.org//download.html?project=home%3Achyyran%3Alibrashader&package=librashader)
+    * SDL2
+
+    You may also configure with development packages for other audio drivers:
+
+    * OpenAL
+    * AO
+    * ALSA
+    * PulseAudio
+
+</details>
+
+## 2. Get the source code
 
 1. In a terminal window, navigate to a directory where you would like to build ares.
 2. Clone the ares repository and change into its directory:
@@ -128,21 +132,25 @@ git clone https://github.com/ares-emulator/ares
 cd ares
 ```
 
-#### 3. Build ares
+## 3. Build ares
 
 First, generate a build environment:
 
 ```
 mkdir build && cd build
-cmake .. -G Ninja
+cmake ..
 ```
-During the above generation step, you can optionally configure ares in a number of ways. See the [Build Options](ares-Build-Options) page for a full list of configuration options. If you wish to compile with clang in particular, pass `-DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++` at the generation step.
+During the above generation step, you can provide a number of configuration options. If you are using Ninja, add `-G Ninja` to the `cmake` invocation above. If you are compiling with clang but GCC is your default compiler, pass `-DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++` at the generation step.
+
+See the [Build Options](ares-Build-Options) page for a full list of configuration options. 
 
 Next, build the project:
 
 ```
 cmake --build .
 ```
+
+If you are building with Makefiles, you should provide the additional `-j#` argument, where # is the number of processor cores on your machine minus one or two.
 
 With ares built, you may run it from the staging directory:
 
@@ -153,62 +161,6 @@ If you want to install ares to another location, you may also optionally do so w
 
 ```
 cmake --install . --prefix </your/chosen/prefix>
-```
-
-
-# Other
-
-Building ares on other Linux distributions should not present a high degree of difficulty. The primary requirement is that OpenGL and one of ares's audio drivers is supported on the system. Here we present general package requirements
-
-### Prerequisites
-
-* Git
-* CMake 3.28 or higher
-* Clang or GCC
-* pkg-config
-
-Optional but recommended build tools include:
-
-* Ninja
-* Ccache
-
-ares requires development versions of the following packages in order to build:
-
-* X11
-* libGL
-* GTK3
-
-Recommended development packages include:
-
-* [librashader](https://software.opensuse.org//download.html?project=home%3Achyyran%3Alibrashader&package=librashader)
-* SDL2
-
-You may also configure with development packages for other audio drivers:
-
-* OpenAL
-* AO
-* ALSA
-* PulseAudio
-
-### Configuration
-
-First, clone the ares repository:
-```
-git clone https://github.com/ares-emulator/ares
-cd ares
-```
-Building ares with `clang` and Ninja is recommended:
-```
-mkdir build && cd build
-cmake .. -G Ninja
-```
-The generation step will report what features are enabled and disabled according to the libraries found on your system. Next, build ares:
-```
-cmake --build .
-```
-After building, products can be found in the `rundir` folder. ares can be run from this location, or the rundir can be relocated. ares can also be `install`ed:
-```
-cmake --install . --prefix <your install prefix>
 ```
 
 For further configuration options, see the [Build Options](ares-Build-Options) page.
