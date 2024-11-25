@@ -17,7 +17,7 @@
     First, install build system dependencies:
 
     ```
-    sudo apt install build-essential cmake pkg-config curl ccache git
+    sudo apt install build-essential cmake pkg-config curl git
     ```
 
     Compiling with clang, Ninja and Ccache is optional, but generally recommended:
