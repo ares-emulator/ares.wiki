@@ -214,6 +214,8 @@ For further configuration options, see the [Build Options](ares-Build-Options) p
 
 The build staging directory uses a standard prefix structure described below. Since ares does not ship any libraries, ares can be run freely from this staging directory, and the rundir can also be relocated. It is still, however, recommended to use CMake's `--install` command to install ares in a particular location. Installs and staging follow CMake `GNUInstallDirs` conventions for directory naming.
 
+If you wish to not install slang-shaders underneath the `ares` data directory, pass `-DARES_BUNDLE_SHADERS=NO` during build configuration.
+
 ```
 rundir
   ├─ bin
