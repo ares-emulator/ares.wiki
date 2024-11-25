@@ -88,7 +88,7 @@
 <details>
   <summary>Other distributions</summary>
 
-* Building ares on other Linux distributions should not present a high degree of difficulty. The primary requirement is that OpenGL and one of ares's audio drivers is supported on the system. Here we present general package requirements
+* Building ares on other Linux distributions should not present a high degree of difficulty. The primary requirement is that OpenGL and one of ares's audio drivers is supported on the system. The general package requirements are as follows:
 
     ### Prerequisites
 
