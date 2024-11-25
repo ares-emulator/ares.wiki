@@ -62,7 +62,7 @@ First, generate a build environment:
 mkdir build && cd build
 cmake .. -G Ninja
 ```
-During the above generation step, you can optionally configure ares in a number of ways. See the [Build Options](ares-Build-Options) page for a full list of configuration options.
+During the above generation step, you can optionally configure ares in a number of ways. See the [Build Options](ares-Build-Options) page for a full list of configuration options. If you wish to compile with clang in particular, pass `-DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++` at the generation step.
 
 Next, build the project:
 
@@ -136,7 +136,7 @@ First, generate a build environment:
 mkdir build && cd build
 cmake .. -G Ninja
 ```
-During the above generation step, you can optionally configure ares in a number of ways. See the [Build Options](ares-Build-Options) page for a full list of configuration options.
+During the above generation step, you can optionally configure ares in a number of ways. See the [Build Options](ares-Build-Options) page for a full list of configuration options. If you wish to compile with clang in particular, pass `-DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++` at the generation step.
 
 Next, build the project:
 
@@ -158,17 +158,25 @@ cmake --install . --prefix </your/chosen/prefix>
 
 # Other
 
+Building ares on other Linux distributions should not present a high degree of difficulty. The primary requirement is that OpenGL and one of ares's audio drivers is supported on the system. Here we present general package requirements
+
 ### Prerequisites
 
 * Git
 * CMake 3.28 or higher
-* A compiler toolchain such as clang or gcc
+* Clang or GCC
+* pkg-config
+
+Optional but recommended build tools include:
+
+* Ninja
+* Ccache
 
 ares requires development versions of the following packages in order to build:
 
 * X11
 * libGL
-* GTK3 (gtk+-3.0)
+* GTK3
 
 Recommended development packages include:
 
@@ -182,12 +190,6 @@ You may also configure with development packages for other audio drivers:
 * ALSA
 * PulseAudio
 
-Optional but recommended build tools include:
-
-* Ninja
-* clang
-* Ccache
-
 ### Configuration
 
 First, clone the ares repository:
@@ -198,7 +200,7 @@ cd ares
 Building ares with `clang` and Ninja is recommended:
 ```
 mkdir build && cd build
-cmake .. -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ -G "Ninja Multi-Config"
+cmake .. -G Ninja
 ```
 The generation step will report what features are enabled and disabled according to the libraries found on your system. Next, build ares:
 ```
