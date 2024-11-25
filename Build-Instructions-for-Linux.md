@@ -138,9 +138,9 @@ First, generate a build environment:
 
 ```
 mkdir build && cd build
-cmake ..
+cmake .. -G Ninja
 ```
-During the above generation step, you can provide a number of configuration options. If you are using Ninja, add `-G Ninja` to the `cmake` invocation above. If you are compiling with clang but GCC is your default compiler, pass `-DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++` at the generation step.
+During the above generation step, you can provide a number of configuration options. If you are not using Ninja, you should omit `-G Ninja` from the `cmake` invocation above. If you wish to compile with clang but GCC is your default compiler, be sure to pass `-DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++` at the generation step.
 
 See the [Build Options](ares-Build-Options) page for a full list of configuration options. 
 
@@ -150,7 +150,7 @@ Next, build the project:
 cmake --build .
 ```
 
-If you are building with Makefiles, you should provide the additional `-j#` argument, where # is the number of processor cores on your machine minus one or two.
+If you are building with Makefiles (the default), you should provide the additional `-j#` argument, where # is the number of processor cores on your machine minus one or two.
 
 With ares built, you may run it from the staging directory:
 
