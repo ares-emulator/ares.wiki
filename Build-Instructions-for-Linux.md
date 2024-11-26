@@ -41,7 +41,8 @@
         libao-dev \
         libopenal-dev \
         libsdl2-dev \
-        libpulse-dev
+        libpulse-dev \
+        libudev-dev
     ```
     Installing [librashader (via Open Build Service)](https://software.opensuse.org//download.html?project=home%3Achyyran%3Alibrashader&package=librashader) is also recommended but not required.
 
@@ -70,7 +71,7 @@
         gtk3-devel \
         libx11-devel \
         libXrandr-devel \
-        mesa-libGL-devel \
+        mesa-libGL-devel 
     ```
     
     Lastly, install optional dependencies (at least one audio driver is recommended):
