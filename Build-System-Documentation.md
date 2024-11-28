@@ -41,6 +41,14 @@ The only way to handle these problems effectively and correctly (considering all
 
 # Further Documentation
 
+## Build vs. Install
+
+This build system chooses to use the `build` command to create a fully functional copy of ares on all platforms, instead of relying on `install` to fix resources in place to create a runnable program. This is done for a few reasons:
+
+* The `build` vs `install` idiom is not as clear cut on Windows and macOS as it is on Linux. On macOS and Windows, the notion of "building" is often considered as "creating a runnable application".
+* The `install` command is not properly compatible with macOS packaging requirements without elaborate workarounds.
+* Convenience and user-friendliness.
+
 ## Supported link expressions
 
 ares needs to assemble a complete tree of dependencies ad-hoc as part of the configuration process. It does this by checking the linked libraries and interface linked libraries of each target recursively and building a set. Because we can link libraries using CMake [generator expressions], the potential complexity of deriving a CMake target from a link expression can be very high. As such, some restrained usage of the `target_link_libraries` command is required. For targets that require special consideration by the dependency resolver (generally, this is any library bundled with ares), the following link expressions are supported:
