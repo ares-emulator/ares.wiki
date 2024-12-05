@@ -8,7 +8,7 @@
 * [Staging Directory Structure](#staging-directory-structure)
 
 ## 1. Install dependencies
-* In a terminal window, install ares dependencies using `apt`:
+* In a terminal window, install ares dependencies using `pkg`:
 
     First, install build system dependencies:
 
