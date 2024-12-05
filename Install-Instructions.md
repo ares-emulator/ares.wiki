@@ -33,5 +33,9 @@ If ares is not available directly on your platform, you may compile it from sour
 
 # FreeBSD
 
-An unofficial port is provided [here](https://cgit.freebsd.org/ports/tree/emulators/ares).
+Install the community port of ares:
+
+```
+pkg install ares
+```
 
