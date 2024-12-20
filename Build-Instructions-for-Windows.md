@@ -112,7 +112,7 @@ cd ares
 Then, invoke CMake as normal with your chosen generator, e.g Ninja:
 ```
 mkdir build && cd build
-cmake .. -G Ninja -DCMAKE_BUILD_TYPE=RelWithDebInfo
+cmake .. -G Ninja
 ```
 For further configuration options, see the [Build Options](ares-Build-Options) page.
 
