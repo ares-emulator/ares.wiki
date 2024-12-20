@@ -66,6 +66,13 @@ Set to `OFF` to not `install` libretro shaders with ares in the ares data direct
 
 ---
 
+#### `ARES_SKIP_DEPS`
+Default: `OFF`
+
+For use by package maintainers; instructs CMake to not fetch prebuilt [ares-deps](https://github.com/ares-emulator/ares-deps) containing the librashader header file and the libretro `slang-shaders` shaders.
+
+---
+
 ### ruby Driver Options
 
 These options control whether ares will search for and attempt to build with the following ruby audio and input drivers.
