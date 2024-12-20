@@ -48,9 +48,9 @@ These options generally control compile optimizations and options that affect co
 | ENABLE_CCACHE | Sets whether to use Ccache to speed up compilation. Disabling Ccache is recommended if you are experimenting with compilation options or working on the build system. | `ON` | All |
 | ENABLE_IPO | Controls whether CMake's interprocedural optimization (LTO) is enabled. | `ON` | All |
 | ARES_PRECOMPILE_HEADERS | Controls whether to precompile headers to reduce compile times. Turn off if you encounter compile issues. | `ON` | All |
-| ARES_CODESIGN_TEAM | Apple Development Team ID for producing signed builds on macOS | None | macOS |
-| ARES_CODESIGN_IDENTITY | Apple Development identity string for producing signed builds on macOS | None | macOS |
-| ENABLE_COMPILER_TRACE | Enable clang compiler traces for debugging compiler performance | None | All |
+| ARES_CODESIGN_TEAM | Apple Development Team ID for producing signed builds on macOS | - | macOS |
+| ARES_CODESIGN_IDENTITY | Apple Development identity string for producing signed builds on macOS | - | macOS |
+| ENABLE_COMPILER_TRACE | Enable clang compiler traces for debugging compiler performance | - | All |
 | CMAKE_OSX_DEPLOYMENT_TARGET | Minimum version of macOS that you wish to build for | "10.13" | macOS |
 | CMAKE_OSX_ARCHITECTURES | Controls whether single-arch or universal binaries are built on macOS | Host | macOS |
 <!-- todo: link the codesigning options to the macOS build page codesigning section that describes what they mean -->
