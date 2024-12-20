@@ -84,7 +84,7 @@ These options control whether ares will search for and attempt to build with the
 ## Miscellaneous Options
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
-| ARES_BUILD_OPTIONAL_TARGETS | Whether to include executable targets besides `desktop-ui` and `sourcery` in the build: Includes `mia-ui` `genius`, `mame2bml` and the `i8080` test suite. | OFF | All |
+| ARES_BUILD_OPTIONAL_TARGETS | Whether to include executable targets besides `desktop-ui` and `sourcery` in the build: Includes `mia-ui` `genius`, `mame2bml` and the `i8080` test suite. | `OFF` | All |
 | CCACHE_PROGRAM | Point CMake toward a specific Ccache installation location | `ON` | All |
 | ARES_SKIP_DEPS | Skip downloading precompiled dependencies from `ares-deps`. This is NOT intended for general use, but is included for debugging purposes. | `ON` | All |
 | \<DEPENDENCY\>_LIBRARY | Point CMake toward a specific library location for a dependency. This is NOT intended for general use, but is included for debugging. If you need to use this option, you should file a bug report. | `ON` | All |
