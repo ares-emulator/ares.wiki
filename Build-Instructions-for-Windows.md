@@ -1,50 +1,13 @@
 > [!NOTE]
 > This page applies to the [in-development new build system](https://github.com/ares-emulator/ares/pull/1686/). For current build instructions, see [here](https://github.com/ares-emulator/ares/blob/master/README.md).
 
-ares on Windows can be built either via the default Windows shell, or within an MSYS2/MinGW environment.
+ares on Windows can be built either within an MSYS2/MinGW environment, or via the default Windows command prompt. If performance is a priority, it is generally recommended to use MSYS2/MinGW. If you want to generate a Visual Studio solution for ares, you may use the Windows command prompt (as well as MSYS2).
 
 ## Table of Contents
-* [Windows Command Prompt](#windows-command-prompt-msvcclang-cl)
 * [MSYS2/MinGW](#msys2mingw)
-
-## Windows Command Prompt (MSVC/Clang-CL)
-
-### Prerequisites
-
-* Windows 10 or higher
-* CMake 3.28 or higher
-* Git for Windows
-* Visual Studio 17 2022
-    * Ensure that the "Desktop Development with C++" package is included in your Visual Studio 2022 installation. Building ares with clang also requires that the "C++ Clang tools for Windows" package is installed.
-
-### Configuration
-
-First, clone the ares repository:
-```
-git clone https://github.com/ares-emulator/ares
-cd ares
-```
-A Visual Studio project can be setup by using the `windows` CMake preset:
-```
-cmake --preset windows
-```
-This preset will generate a Visual Studio project for ares using Clang-CL that will build all targets and package dependencies appropriately. 
-
-If you prefer to use the MSVC compiler, specify the `windows-msvc` preset:
-```
-cmake --preset windows-msvc
-```
-Visual Studio presets will generate single-architecture configuration with the host architecture will be created; if you would like to compile for a specific architecture, you may specify `-A x64` or `-A arm64` as appropriate. Multi-architecture configuration is not supported. 32-bit `x86` builds are not currently supported (*note 10/14: WIP, may work, just untested*).
-
-If you wish to build ares from the command line rather than within Visual Studio, you may do so:
-```
-cd <build_msvc|build_vsclang>
-cmake --build .
-```
+* [Windows Command Prompt](#windows-command-prompt-msvcclang-cl)
 
 ## MSYS2/MinGW
-
-Under MSYS2/MinGW, the same Visual Studio CMake presets above are also supported. Under MSYS2/MinGW, we may also however build with GNU Clang or GCC.
 
 ### 1. Install dependencies
 
@@ -125,3 +88,39 @@ After building ares, the artifacts will be located in the `build/desktop-ui/rund
 
 ```
 cmake --install . --prefix </your/install/location>
+
+
+## Windows Command Prompt (MSVC/Clang-CL)
+
+### Prerequisites
+
+* Windows 10 or higher
+* CMake 3.28 or higher
+* Git for Windows
+* Visual Studio 17 2022
+    * Ensure that the "Desktop Development with C++" package is included in your Visual Studio 2022 installation. Building ares with clang also requires that the "C++ Clang tools for Windows" package is installed.
+
+### Configuration
+
+First, clone the ares repository:
+```
+git clone https://github.com/ares-emulator/ares
+cd ares
+```
+A Visual Studio project can be setup by using the `windows` CMake preset:
+```
+cmake --preset windows
+```
+This preset will generate a Visual Studio project for ares using Clang-CL that will build all targets and package dependencies appropriately. 
+
+If you prefer to use the MSVC compiler, specify the `windows-msvc` preset:
+```
+cmake --preset windows-msvc
+```
+Visual Studio presets will generate single-architecture configuration with the host architecture will be created; if you would like to compile for a specific architecture, you may specify `-A x64` or `-A arm64` as appropriate. Multi-architecture configuration is not supported. 32-bit `x86` builds are not currently supported (*note 10/14: WIP, may work, just untested*).
+
+If you wish to build ares from the command line rather than within Visual Studio, you may do so:
+```
+cd <build_msvc|build_vsclang>
+cmake --build .
+```
