@@ -88,7 +88,7 @@ After building ares, the artifacts will be located in the `build/desktop-ui/rund
 
 ```
 cmake --install . --prefix </your/install/location>
-
+```
 
 ## Windows Command Prompt (MSVC/Clang-CL)
 
