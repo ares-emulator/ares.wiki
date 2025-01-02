@@ -18,7 +18,7 @@ ares on Windows can be built either within an MSYS2/MinGW environment, or via th
 
 * After installing MSYS2, launch the `clang64` environment from the root `msys2` folder in your `C:/` drive.
 
-    Next, install clang:
+    Next, install a toolchain to build with clang:
     ```
     pacman -S mingw-w64-clang-x86_64-toolchain
     ```
