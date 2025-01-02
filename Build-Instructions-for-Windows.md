@@ -52,7 +52,7 @@ Under MSYS2, the Visual Studio CMake presets above are still supported. Within M
 <details>
   <summary>x64</summary>
 
-* After installing MSYS2, launch the `clang64` environment from the root `msys2` folder in your `C:/` drive.
+* After installing MSYS2, launch the `clang64` environment from the root `msys64` folder in your `C:/` drive.
 
     Next, install a toolchain to build with clang:
     ```
@@ -77,7 +77,7 @@ Under MSYS2, the Visual Studio CMake presets above are still supported. Within M
 <details>
   <summary>ARM64</summary>
 
-* After installing MSYS2, launch the `clangarm64` environment from the root `msys2` folder in your C:/ drive.
+* After installing MSYS2, launch the `clangarm64` environment from the root `msys64` folder in your C:/ drive.
 
     Next, install clang:
     ```
