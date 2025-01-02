@@ -1,6 +1,3 @@
-> [!NOTE]
-> This page applies to the [in-development new build system](https://github.com/ares-emulator/ares/pull/1686/). For current build instructions, see [here](https://github.com/ares-emulator/ares/blob/master/README.md).
-
 ## Prerequisites
 
 * macOS 10.15 or higher
