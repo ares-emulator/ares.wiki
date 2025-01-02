@@ -25,7 +25,7 @@ ares on Windows can be built either within an MSYS2/MinGW environment, or via th
     Now, install required dependencies:
 
     ```
-    pacman -S git cmake curl
+    pacman -S git mingw-w64-clang-x86_64-cmake curl
     ```
 
     To build ares, Ninja is the recommended build tool:
