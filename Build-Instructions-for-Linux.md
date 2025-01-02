@@ -1,6 +1,3 @@
-> [!NOTE]
-> This page applies to the [in-development new build system](https://github.com/ares-emulator/ares/pull/1686/). For current build instructions, see [here](https://github.com/ares-emulator/ares/blob/master/README.md).
-
 ## Table of Contents
 * [Installing Dependencies](#1-install-dependencies)
 * [Cloning ares](#2-get-the-source-code)
