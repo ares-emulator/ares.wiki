@@ -14,8 +14,7 @@ This page contains install instructions for all supported platforms. For instruc
 
 # macOS
 
-1. Download the latest version of ares from either [the official website](https://ares-emu.net/download) or the project's [GitHub Releases page](https://github.com/ares-emulator/ares/releases).
-* For most users, downloading the "macos-latest.zip" release is recommended. For users on older Intel systems without Metal support, choose "macos-compat.zip". 
+1. Download the latest version of ares from either [the official website](https://ares-emu.net/download) or the project's [GitHub Releases page](https://github.com/ares-emulator/ares/releases). Select the `macos-universal.zip` version.
 2. Double click the .zip archive to decompress it.
 3. Drag ares.app to the Applications folder.
 4. Double click ares.app to launch ares.
