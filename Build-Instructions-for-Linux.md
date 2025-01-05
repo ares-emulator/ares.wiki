@@ -153,7 +153,7 @@ If you are building with Makefiles (the default), you should provide the additio
 With ares built, you may run it from the staging directory:
 
 ```
-./build/desktop-ui/rundir/ares
+./rundir/bin/ares
 ```
 If you want to install ares to another location, you may also optionally do so with CMake:
 
