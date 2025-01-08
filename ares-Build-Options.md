@@ -74,6 +74,13 @@ For use by package maintainers; instructs CMake to not fetch prebuilt [ares-deps
 
 ---
 
+#### `ARES_BASELINE_OPTIMIZATIONS`
+Default: `ON`
+
+Controls whether to pass a "minimum" target instruction set version to the compiler representing the minimum level of SSE functionality we expect to be able to use. Defaults to `x86-64-v2` on x86_64; undefined on arm64.
+
+---
+
 ### ruby Driver Options
 
 These options control whether ares will search for and attempt to build with the following ruby audio and input drivers.
