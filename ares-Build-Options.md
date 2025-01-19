@@ -34,7 +34,7 @@ Supported build types are `<Debug|Release|RelWithDebInfo|MinSizeRel>`.
 #### `ARES_ENABLE_LIBRASHADER`
 Default: `ON`
 
-This flag may be disabled if you wish to compile without librashader and slang-shaders, producing a slimmer build. Note that the librashader header is still required to build without librashader; however, this header is bundled as a dependency on all platforms and it should not be necessary to install any dependency to build without librashader.
+This flag may be disabled if you wish to compile without librashader and slang-shaders, producing a slimmer build. Note that the librashader header is still required to build without librashader; however, this header is bundled as part of [ares-deps](https://github.com/ares-emulator/ares-deps) on all platforms and it should not be necessary to install any dependency to build without librashader.
 
 ---
 
