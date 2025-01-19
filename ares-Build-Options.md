@@ -72,12 +72,18 @@ Default: `OFF`
 
 For use by package maintainers; instructs CMake to not fetch prebuilt [ares-deps](https://github.com/ares-emulator/ares-deps) containing the librashader header file and the libretro `slang-shaders` shaders.
 
+> [!NOTE]
+> Enabling this option means that the *required* librashader header will not be located by default and will need to be either supplied or located on the system.
+
 ---
 
 #### `ARES_ENABLE_MINIMUM_CPU`
 Default: `ON`
 
 Controls whether to pass a "minimum" target instruction set version to the compiler representing the minimum level of SSE functionality we expect to be able to use. Defaults to `x86-64-v2` on x86_64; undefined on arm64.
+
+> [!NOTE]
+> Building ares without advanced SSE feature sets can mean a performance loss of 10% or higher depending on the system. It is recommended to keep enabled and define this minimum requirement for x86_64 systems.
 
 ---
 
