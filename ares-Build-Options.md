@@ -46,12 +46,13 @@ These options generally control compile optimizations and options that affect co
 |-----------|-------------|---------|-----|
 | ARES_BUILD_LOCAL | Controls the `-march=native` option for producing more optimized code for the target machine. Also controls certain entitlements and runtime options on macOS that interfere with debugging but are required for notarization and distribution. | `ON` | All |
 | ENABLE_CCACHE | Sets whether to use Ccache to speed up compilation. Disabling Ccache is recommended if you are experimenting with compilation options or working on the build system. | `ON` | All |
-| ENABLE_IPO | Controls whether CMake's interprocedural optimization (LTO) is enabled. | `ON` | All |
+| ENABLE_IPO | Controls whether CMake's interprocedural optimization (otherwise known as link-time optimization or LTO) is enabled. | `ON` | All |
 | ARES_PRECOMPILE_HEADERS | Controls whether to precompile headers to reduce compile times. Turn off if you encounter compile issues. | `OFF` | All |
 | ARES_UNITY_CORES | Builds each core in ares as a single translation unit. Faster cold build times and slightly better performance, but slower incremental builds.  | `OFF` | All |
 | ARES_CODESIGN_TEAM | Apple Development Team ID for producing signed builds on macOS | - | macOS |
 | ARES_CODESIGN_IDENTITY | Apple Development identity string for producing signed builds on macOS | - | macOS |
 | ENABLE_COMPILER_TRACE | Enable clang compiler traces for debugging compiler performance | - | All |
+| ARES_MINGW_USE_DWARF_SYMBOLS | On Windows MSYS2/MinGW toolchains, generate DWARF debug symbols instead of CodeView ones, for use with gdb or lldb. | `ON` for GCC, otherwise `OFF` | Windows |
 | CMAKE_OSX_DEPLOYMENT_TARGET | Minimum version of macOS that you wish to build for | "10.13" | macOS |
 | CMAKE_OSX_ARCHITECTURES | Controls whether single-arch or universal binaries are built on macOS | Host | macOS |
 <!-- todo: link the codesigning options to the macOS build page codesigning section that describes what they mean -->
