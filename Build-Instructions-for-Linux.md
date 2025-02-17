@@ -6,6 +6,8 @@
 
 ## 1. Install dependencies
 
+Note that ares currently only supports building with CMake version 3.28 or higher. Some LTS or less recent distributions may not package this version out of the box. If your distribution does not include 3.28, it should be possible to be install via either CMake's [binary distribution](https://cmake.org/download/) or the dedicated [Kitware apt repository](https://apt.kitware.com).
+
 <details>
   <summary>Debian-based (Ubuntu, etc.)</summary>
 
