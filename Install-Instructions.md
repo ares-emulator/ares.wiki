@@ -23,7 +23,7 @@ This page contains install instructions for all supported platforms. For instruc
 
 ares will generally run on any Linux system, as long as OpenGL is supported and at least one of ares's audio and input drivers are supported. Use of the N64 core requires your system to have a Vulkan driver.
 
-ares installation depends on your distribution and package manager. The ares team does not directly maintain any Linux builds at this time, but there are builds available via several unofficial channels:
+ares installation depends on your distribution and package manager. The ares team does not directly maintain any Linux packages at this time, but there are builds available via several unofficial channels:
 
 * [Flatpak](https://flathub.org/apps/dev.ares.ares)
 * [AUR](https://aur.archlinux.org/packages/ares-emu)
