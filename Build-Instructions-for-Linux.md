@@ -68,7 +68,7 @@ Note that ares currently only supports building with CMake version 3.28 or highe
     ```
     sudo dnf install \
         gtk3-devel \
-        libx11-devel \
+        libX11-devel \
         libXrandr-devel \
         mesa-libGL-devel 
     ```
@@ -78,7 +78,7 @@ Note that ares currently only supports building with CMake version 3.28 or highe
     sudo dnf install \
         openal-soft-devel \
         alsa-lib-devel \
-        sdl2-devel \
+        SDL2-devel \
         pulseaudio-libs-devel
     ```
     Installing [librashader (via Open Build Service)](https://software.opensuse.org//download.html?project=home%3Achyyran%3Alibrashader&package=librashader) is also recommended but not required.
