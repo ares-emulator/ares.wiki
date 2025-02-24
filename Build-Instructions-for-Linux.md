@@ -79,7 +79,8 @@ Note that ares currently only supports building with CMake version 3.28 or highe
         openal-soft-devel \
         alsa-lib-devel \
         SDL2-devel \
-        pulseaudio-libs-devel
+        pulseaudio-libs-devel \
+        libao-devel 
     ```
     Installing [librashader (via Open Build Service)](https://software.opensuse.org//download.html?project=home%3Achyyran%3Alibrashader&package=librashader) is also recommended but not required.
 
