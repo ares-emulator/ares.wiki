@@ -53,7 +53,7 @@ These options generally control compile optimizations and options that affect co
 | ARES_CODESIGN_IDENTITY | Apple Development identity string for producing signed builds on macOS | - | macOS |
 | ENABLE_COMPILER_TRACE | Enable clang compiler traces for debugging compiler performance | - | All |
 | ARES_MINGW_USE_DWARF_SYMBOLS | On Windows MSYS2/MinGW toolchains, generate DWARF debug symbols instead of CodeView ones, for use with gdb or lldb. | `ON` for GCC, otherwise `OFF` | Windows |
-| CMAKE_OSX_DEPLOYMENT_TARGET | Minimum version of macOS that you wish to build for | "10.13" | macOS |
+| CMAKE_OSX_DEPLOYMENT_TARGET | Minimum version of macOS that you wish to build for | "10.15" | macOS |
 | CMAKE_OSX_ARCHITECTURES | Controls whether single-arch or universal binaries are built on macOS | Host | macOS |
 <!-- todo: link the codesigning options to the macOS build page codesigning section that describes what they mean -->
 
