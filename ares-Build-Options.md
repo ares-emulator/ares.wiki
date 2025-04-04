@@ -71,10 +71,7 @@ Set to `OFF` to not `install` libretro shaders with ares in the ares data direct
 #### `ARES_SKIP_DEPS`
 Default: `OFF`
 
-For use by package maintainers; instructs CMake to not fetch prebuilt [ares-deps](https://github.com/ares-emulator/ares-deps) containing the librashader header file and the libretro `slang-shaders` shaders.
-
-> [!NOTE]
-> Enabling this option means that the *required* librashader header will not be located by default and will need to be either supplied or located on the system.
+For use by package maintainers; instructs CMake to not fetch prebuilt [ares-deps](https://github.com/ares-emulator/ares-deps). On Linux, this option fetches only `slang-shaders`.
 
 ---
 
@@ -107,6 +104,7 @@ These options control whether ares will search for and attempt to build with the
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
 | ARES_BUILD_OPTIONAL_TARGETS | Whether to include supplementary executable targets besides `desktop-ui` and `sourcery` in the build. | `OFF` | All |
+| ARES_ENABLE_CHD | Enables support for MAME's "compressed hunks of data" format via libchdr. | `ON` | All |
 | CCACHE_PROGRAM | Point CMake toward a specific Ccache installation location | `ON` | All |
 | ARES_SKIP_DEPS | Skip downloading precompiled dependencies from `ares-deps`. This is NOT intended for general use, but is included for debugging purposes. | `ON` | All |
 | \<DEPENDENCY\>_LIBRARY | Point CMake toward a specific library location for a dependency. This is NOT intended for general use, but is included for debugging. If you need to use this option, you should file a bug report. | `ON` | All |
