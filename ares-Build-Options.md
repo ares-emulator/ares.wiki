@@ -91,14 +91,14 @@ These options control whether ares will search for and attempt to build with the
 
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
-| ARES_ENABLE_OPENAL | Enables the OpenAL audio driver | `ON` | Linux |
-| ARES_ENABLE_SDL | Enables the SDL audio and input drivers | `ON` | Linux |
-| ARES_ENABLE_OSS | Enables the OSS audio driver | `ON` | Linux |
-| ARES_ENABLE_ALSA | Enables the ALSA audio driver | `ON` | Linux |
-| ARES_ENABLE_PULSEAUDIO | Enables the Pulse and Pulse-Simple audio drivers | `ON` | Linux |
-| ARES_ENABLE_AO | Enables the AO audio driver | `ON` | Linux |
-| ARES_ENABLE_UDEV | Enables the udev input driver | `ON` | Linux |
-| ARES_ENABLE_UHID | Enables the uhid input driver | `ON` | Linux |
+| ARES_ENABLE_OPENAL | Enables the OpenAL audio driver | `ON` | Linux/BSD |
+| ARES_ENABLE_SDL | Enables the SDL audio and input drivers | `ON` | Linux/BSD |
+| ARES_ENABLE_OSS | Enables the OSS audio driver | `ON` | Linux/BSD |
+| ARES_ENABLE_ALSA | Enables the ALSA audio driver | `ON` | Linux/BSD |
+| ARES_ENABLE_PULSEAUDIO | Enables the Pulse and Pulse-Simple audio drivers | `ON` | Linux/BSD |
+| ARES_ENABLE_AO | Enables the AO audio driver | `ON` | Linux/BSD |
+| ARES_ENABLE_UDEV | Enables the udev input driver | `ON` | Linux/BSD |
+| ARES_ENABLE_USBHID | Enables the usbhid input driver | `ON` | BSD |
 
 ## Miscellaneous Options
 | Variable  | Description | Default | OS  |
