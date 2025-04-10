@@ -39,7 +39,7 @@
         librashader \
         openal-soft \
         pulseaudio \
-        sdl2 \
+        sdl3 \
         vulkan-loader
     ```
 
