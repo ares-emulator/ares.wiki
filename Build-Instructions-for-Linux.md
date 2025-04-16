@@ -39,7 +39,7 @@ Note that ares currently only supports building with CMake version 3.28 or highe
         libasound2-dev \
         libao-dev \
         libopenal-dev \
-        libsdl2-dev \
+        libsdl3-dev \
         libpulse-dev \
         libudev-dev
     ```
@@ -78,7 +78,7 @@ Note that ares currently only supports building with CMake version 3.28 or highe
     sudo dnf install \
         openal-soft-devel \
         alsa-lib-devel \
-        SDL2-devel \
+        SDL3-devel \
         pulseaudio-libs-devel \
         libao-devel 
     ```
