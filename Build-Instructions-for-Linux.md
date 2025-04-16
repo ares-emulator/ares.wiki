@@ -112,7 +112,7 @@ Note that ares currently only supports building with CMake version 3.28 or highe
     Recommended development packages include:
 
     * [librashader](https://software.opensuse.org//download.html?project=home%3Achyyran%3Alibrashader&package=librashader)
-    * SDL2
+    * SDL3
 
     You may also configure with development packages for other audio drivers:
 
