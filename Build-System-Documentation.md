@@ -90,9 +90,6 @@ ares adds another small degree of complexity here. Since many targets in ares us
 > [!NOTE]
 > "Intellisense" in Visual Studio is largely broken when used with ares, because it attempts to compile any `.cpp` file directly, even though ares treats many `.cpp` files as headers. It also has issues with unintuitive namespacing patterns that are common in ares.
 
-> [!NOTE]
-> We currently force CMake to suppress automatic build system regeneration, because our build process refreshes the contents of our generated `sourcery` sources, which then trips CMake's detection that our file contents have changed, excessively regenerating the entire build system on every build. Better `sourcery` behavior may be a "good first issue" when working on this build system.
-
 ## ares-deps
 
 ares's build system pulls in some precompiled dependencies on macOS and Windows for libraries that have significant toolchain requirements or are otherwise cumbersome to build locally. Complete documentation on this subject is available in the [ares-deps] article.
