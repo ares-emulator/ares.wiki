@@ -27,7 +27,7 @@ ares installation depends on your distribution and package manager. The ares tea
 
 * [Flatpak](https://flathub.org/apps/dev.ares.ares)
 * [AUR](https://aur.archlinux.org/packages/ares-emu)
-* [AppImage](https://github.com/bmsuseluda/ares-emu-appimage)
+* [AppImage](https://github.com/pkgforge-dev/ares-emu-appimage)
 
 If ares is not available directly on your platform, you may compile it from source. See the [Linux Build Instructions](https://github.com/ares-emulator/ares/wiki/Build-Instructions-For-Linux) page for more information.
 
