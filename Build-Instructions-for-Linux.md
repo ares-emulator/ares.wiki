@@ -142,7 +142,7 @@ mkdir build && cd build
 cmake .. -G Ninja
 ```
 
-By default, ares will fetch slang-shaders via download when configuring with CMake; this requires internet access and for your CMake installation to have been built with SSL/TLS support. If you are building ares in an environment without one or both of these things, you should provide `-DARES_SKIP_DEPS=ON` when configuring to skip fetching the optional slang shaders resource.
+By default, ares will fetch slang-shaders via download when configuring with CMake; this requires internet access and for your CMake installation to have been built with SSL/TLS support. If you are building ares in an environment without network access or TLS, or if you already have slang-shaders installed on your system, you should provide `-DARES_SKIP_DEPS=ON` when configuring to skip fetching them.
 
 If you are not using Ninja, you should omit `-G Ninja` from the `cmake` invocation above. If you wish to compile with clang but GCC is your default compiler, be sure to pass `-DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++` at the configuration step.
 
