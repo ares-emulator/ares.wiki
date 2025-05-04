@@ -141,7 +141,10 @@ First, generate a build environment:
 mkdir build && cd build
 cmake .. -G Ninja
 ```
-During the above generation step, you can provide a number of configuration options. If you are not using Ninja, you should omit `-G Ninja` from the `cmake` invocation above. If you wish to compile with clang but GCC is your default compiler, be sure to pass `-DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++` at the generation step.
+
+By default, ares will fetch slang-shaders via download when configuring with CMake; this requires internet access and for your CMake installation to have been built with SSL/TLS support. If you are building ares in an environment without one or both of these things, you should provide `-DARES_SKIP_DEPS=ON` when configuring to skip fetching the optional slang shaders resource.
+
+If you are not using Ninja, you should omit `-G Ninja` from the `cmake` invocation above. If you wish to compile with clang but GCC is your default compiler, be sure to pass `-DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++` at the configuration step.
 
 See the [Build Options](ares-Build-Options) page for a full list of configuration options. 
 
