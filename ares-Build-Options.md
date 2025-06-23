@@ -103,6 +103,7 @@ These options control whether ares will search for and attempt to build with the
 ## Miscellaneous Options
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
+| ARES_BUILD_OFFICIAL | Use an official `git describe` version string for the application version information. For CI, this is `ON` for builds on the master branch. | `OFF` | All |
 | ARES_BUILD_OPTIONAL_TARGETS | Whether to include supplementary executable targets besides `desktop-ui` and `sourcery` in the build. | `OFF` | All |
 | ARES_ENABLE_CHD | Enables support for MAME's "compressed hunks of data" format via libchdr. | `ON` | All |
 | CCACHE_PROGRAM | Point CMake toward a specific Ccache installation location | `ON` | All |
