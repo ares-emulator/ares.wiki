@@ -168,7 +168,7 @@ Next, build the project:
 cmake --build .
 ```
 
-If you are building with Makefiles (the default), you should provide the additional `-j#` argument, where # is the number of processor cores on your machine minus one or two.
+If you are building with Makefiles (the default), you should add `--parallel #`, where # is the number of processor cores on your machine minus one or two, in order to build ares faster.
 
 With ares built, you may run it from the staging directory:
 
