@@ -52,25 +52,37 @@ Note that ares currently only supports building with CMake version 3.28 or highe
 
 * In a terminal window, install ares dependencies using `dnf`:
 
-    Build system dependencies:
+    First, install **required** build system dependencies:
 
     ```
     sudo dnf install cmake pkg-config curl git
     ```
 
-    Compiling with clang, Ninja, and Ccache is not required, but generally recommended:
+    Optionally, install dependencies for compiling with clang, Ninja, and Ccache. This is not required, but **generally recommended**:
+
     ```
     sudo dnf install clang ninja-build ccache
     ```
 
-    Next, install required ares dependencies:
+    Next, install **required** ares dependencies:
 
     ```
     sudo dnf install \
-        gtk3-devel \
         libX11-devel \
         libXrandr-devel \
         mesa-libGL-devel 
+    ```
+
+    Next, install application toolkit dependencies. Currently, it is **recommended** to use GTK3:
+
+    ```
+    sudo dnf install gtk3-devel
+    ```
+
+    Optionally, you can use Qt6 instead. Using this toolkit with ares is currently **experimental** and things might be broken on your system:
+
+    ```
+    sudo dnf install qt6-qtbase-devel
     ```
     
     Lastly, install optional dependencies (at least one audio driver is recommended):
@@ -146,6 +158,8 @@ By default, ares will fetch slang-shaders via download when configuring with CMa
 
 If you are not using Ninja, you should omit `-G Ninja` from the `cmake` invocation above. If you wish to compile with clang but GCC is your default compiler, be sure to pass `-DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++` at the configuration step.
 
+In order to use Qt6 for ares, be sure to pass `-DUSE_QT6=ON` at the configuration step.
+
 See the [Build Options](ares-Build-Options) page for a full list of configuration options. 
 
 Next, build the project:
@@ -161,6 +175,9 @@ With ares built, you may run it from the staging directory:
 ```
 ./rundir/bin/ares
 ```
+
+*Note: Ares built with Qt6 on Wayland currently requires to first define environment variable `QT_QPA_PLATFORM=xcb` in order to run.*
+
 If you want to install ares to another location, you may also optionally do so with CMake:
 
 ```
