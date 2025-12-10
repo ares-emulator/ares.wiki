@@ -178,7 +178,7 @@ With ares built, you may run it from the staging directory:
 
 *Note: On systems using a Wayland session, ares built with Qt6 currently requires to first define environment variable `QT_QPA_PLATFORM=xcb` in order to run.*
 
-If you want to install ares to another location, you may also optionally do so with CMake:
+If you want to install ares to another location (for example, `~/.local`), you may also optionally do so with CMake:
 
 ```
 cmake --install . --prefix </your/chosen/prefix>
