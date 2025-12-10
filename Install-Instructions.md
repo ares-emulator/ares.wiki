@@ -8,13 +8,13 @@ This page contains install instructions for all supported platforms. For instruc
 
 # Windows
 
-## Direct Download
+### Direct Download
 
 1. Download the latest version of ares from either [the official website](https://ares-emu.net/download) or the project's [GitHub Releases page](https://github.com/ares-emulator/ares/releases).
 2. Extract the downloaded .zip archive to your preferred installation location.
 3. To run ares, launch ares.exe.
 
-## Windows Package Manager (winget)
+### Windows Package Manager (winget)
 
 ares is unofficially available as a package on winget maintained by an external contributor. To install it:
 
