@@ -29,7 +29,7 @@ Note that ares currently only supports building with CMake version 3.28 or highe
     ```
     sudo apt install \
         libgtk-3-dev \
-        libcanberra-gtk-module \
+        libcanberra-gtk3-module \
         libgl-dev
     ```
     
