@@ -21,26 +21,12 @@
     Next, install required ares dependencies:
 
     ```
-    sudo pkg install \
-        gtk3 \
-        libX11 \
-        libXext \
-        libXrandr \
-        libXrender \
-        libglvnd
+    sudo pkg install gtk3 sdl3
     ```
     
-    Lastly, install optional dependencies (at least one audio driver is recommended):
+    Lastly, install optional dependencies:
     ```
-    sudo pkg install \
-        alsa-lib \
-        libao \
-        libudev-devd \
-        librashader \
-        openal-soft \
-        pulseaudio \
-        sdl3 \
-        vulkan-loader
+    sudo pkg install librashader
     ```
 
 ## 2. Get the source code
