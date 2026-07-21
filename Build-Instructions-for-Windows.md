@@ -9,7 +9,7 @@ ares on Windows can be built either via the default Windows command prompt, or w
 ### Prerequisites
 
 * Windows 10 or higher
-* [CMake 3.28 or higher](https://cmake.org/download/)
+* [CMake 4.2 or higher](https://cmake.org/download/)
 * Git for Windows
 * Visual Studio 18 2026
     * Ensure that the "Desktop Development with C++" package is included in your Visual Studio 2026 installation. Building ares with clang also requires that the "C++ Clang tools for Windows" package is installed.
