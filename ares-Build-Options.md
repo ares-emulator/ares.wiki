@@ -111,7 +111,7 @@ These options control whether ares will search for and attempt to build with the
 | \<DEPENDENCY\>_LIBRARY | Point CMake toward a specific library location for a dependency. This is NOT intended for general use, but is included for debugging. If you need to use this option, you should file a bug report. | `ON` | All |
 | \<DEPENDENCY\>_INCLUDE_DIR | Point CMake toward a specific library include directory. This is NOT intended for general use, but is included for debugging. If you need to use this option, you should file a bug report. | `ON` | All |
 | WITH_SYSTEM_ZLIB | Try to use a system-installed zlib when compiling libchdr  | `OFF` | macOS |
-| USE_QT6 | Try to build with QT6 on Linux instead of GTK3 (experimental) | `OFF` | Linux |
+| USE_QT6 | Try to build with QT6 on Linux or BSD instead of GTK3 (experimental) | `OFF` | Linux/BSD |
 | ARES_VERSION_OVERRIDE | Define a custom ares version when building. | - | All |
 | ARES_PROFILE_ACCURACY | Mostly unused in modern versions of ares; acts as a compile-time switch to prefer accuracy over performance in certain areas in some emulator cores. | `OFF` | ALL |
 
