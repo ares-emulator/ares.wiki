@@ -10,7 +10,7 @@
     First, install build system dependencies:
 
     ```
-    sudo pkg install cmake git pkgconf
+    sudo pkg install cmake-core git pkgconf
     ```
 
     Compiling with Ninja and Ccache is optional, but generally recommended:
