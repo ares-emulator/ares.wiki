@@ -41,6 +41,8 @@ cd <build_msvc|build_vsclang>
 cmake --build .
 ```
 
+**Note:** You may experience performance degradation building via the command line. Open the solution file generated above in Visual Studio and build from within Visual Studio
+
 ## MSYS2/MinGW
 
 Under MSYS2, the Visual Studio CMake presets above are still supported. Within MSYS2, ares can also be built in MSYS2 to target `libc++` and use GNU Clang:
