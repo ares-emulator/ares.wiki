@@ -122,7 +122,8 @@ After configuration, build ares:
 cmake --build .
 ```
 
-After building ares, the artifacts will be located in the `build/desktop-ui/rundir` folder. ares.exe may be run from here, or the rundir may be relocated wherever you wish to install. You may optionally run CMake install to install ares:
+## Conclusion
+After building ares, the artifacts will be located in the `<build_msvc|build_vsclang|build>/desktop-ui/rundir` folder. ares.exe may be run from here, or the rundir may be relocated wherever you wish to install. You may optionally run CMake install to install ares:
 
 ```
 cmake --install . --prefix </your/install/location>
